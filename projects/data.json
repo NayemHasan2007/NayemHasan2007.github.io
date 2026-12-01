@@ -1,0 +1,76 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "AI Customer Support RAG Agent",
+      "subtitle": "A Messenger support bot that answers from a custom knowledge base and hands over to a human when needed.",
+      "category": "RAG - AI Agent",
+      "problem": "Customers expect quick, accurate answers at any hour, while some conversations still need a real support agent.",
+      "solution": "Built an n8n AI agent that retrieves answers from a Supabase vector store and remembers the conversation. When a person is needed, it pauses the bot for that customer and alerts the team on Telegram, where one button resumes automated replies.",
+      "technologies": [
+        "n8n",
+        "OpenAI API",
+        "Google Gemini",
+        "Supabase",
+        "PostgreSQL",
+        "pgvector",
+        "Messenger API",
+        "Telegram Bot API"
+      ],
+      "features": [
+        "Answers grounded in a custom knowledge base (RAG)",
+        "Persistent conversation memory",
+        "Filtering of non-text events and message echo loops",
+        "Automatic human handover with a Telegram alert",
+        "One-click bot resume from Telegram"
+      ],
+      "images": [
+                "project_101.png",
+                "project_102.png",
+                "project_103.png",
+                "project_104.png"
+            ],
+      "liveDemo": "",
+      "github": "https://github.com/NayemHasan2007/ai-customer-support-rag-agent",
+      "demoVideo": ""
+    },
+    {
+      "id": 2,
+      "title": "AI B2B Outreach & CRM Engine",
+      "subtitle": "Five n8n workflows that find leads, draft personalized emails and follow up, with human approval before sending.",
+      "category": "Automation",
+      "problem": "Generic cold emails get ignored, and inconsistent follow-up lets interested leads slip away.",
+      "solution": "Built a modular n8n system that collects leads through Apify, researches each company website and drafts a tailored email with OpenAI. Drafts are sent through Gmail only after approval in a Google Sheets CRM, then replies are tracked and follow-ups are handled automatically.",
+      "technologies": [
+        "n8n",
+        "OpenAI API",
+        "JavaScript",
+        "Apify",
+        "Google Sheets",
+        "Gmail API",
+        "Telegram Bot API"
+      ],
+      "features": [
+        "Lead discovery and data cleanup from a simple form",
+        "AI website research with personalized subject lines and email drafts",
+        "Human approval step before any outreach email is sent",
+        "Delayed sending through Gmail with status logging",
+        "Reply detection with Telegram alerts and a 3-day follow-up",
+        "Central error monitoring with Telegram notifications"
+      ],
+      "images": [
+                "project_201.png",
+                "project_202.png",
+                "project_203.png",
+                "project_204.png",
+                "project_205.png",
+                "project_206.png",
+                "project_207.png",
+                "project_208.png"
+            ],
+      "liveDemo": "",
+      "github": "https://github.com/NayemHasan2007/Autonomous-AI-B2B-Outreach-Engine",
+      "demoVideo": ""
+    }
+  ]
+}

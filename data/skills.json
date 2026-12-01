@@ -1,0 +1,10 @@
+{
+  "skills": [
+    { "category": "Languages", "items": ["Python", "JavaScript", "C", "C++"] },
+    { "category": "Frontend", "items": ["HTML", "CSS", "React"] },
+    { "category": "Backend", "items": ["FastAPI", "Flask", "Node.js", "REST API", "JWT"] },
+    { "category": "Data & Scraping", "items": ["Pandas", "Selenium", "BeautifulSoup", "OpenPyXL", "ReportLab"] },
+    { "category": "Database & Tools", "items": ["SQLite3", "MongoDB", "MySQL", "Linux", "Git / GitHub"] },
+    { "category": "Fundamentals", "items": ["Arrays & Linked Lists", "Stacks & Queues", "Searching & Sorting"] }
+  ]
+}
